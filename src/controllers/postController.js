@@ -13,8 +13,8 @@ const createPostController = async (req, res) => {
      const result = await uploadFile(file.buffer, `${uuidv4()}`); */
 
     const [ caption, result ] = await Promise.all([
-        generateCaption(base64Image),
-        uploadFile(file.buffer, `${uuidv4()}`)
+        generateCaption(base64Image),//Yaha pe aiService ka use ho rha hai
+        uploadFile(file.buffer, `${uuidv4()}`)//Yaha pe storageService ka use ho rha hai image and image ka filename ko imagekit mein upload karne ke liye
     ]);
 
     const post = await postModel.create({

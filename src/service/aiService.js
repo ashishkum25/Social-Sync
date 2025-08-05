@@ -1,6 +1,6 @@
 const { GoogleGenAI } = require("@google/genai");
 
-// The client gets the API key from the environment variable `GEMINI_API_KEY`.
+// The client gets the API key from the environment variable `GEMINI_API_KEY`.//Agar apne .env file mein GEMINI_API_KEY set kiya hai to yeh use karega
 const ai = new GoogleGenAI({});
 
 
